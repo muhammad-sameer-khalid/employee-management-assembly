@@ -119,7 +119,3 @@ To build and run it:
 | Architecture | 32-bit |
 | Application Type | Console Application |
 | Project Category | Academic / Low-Level Programming |
-
-## License
-
-No license has been specified. Verify the original project ownership and Irvine32 library licensing before selecting a distribution license.
